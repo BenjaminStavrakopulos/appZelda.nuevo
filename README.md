@@ -13,6 +13,10 @@ Aplicación móvil hecha con Ionic y Angular para consultar armas y monstruos de
 - Rutas protegidas según el estado de la sesión.
 - Página de error 404 con envío de reporte.
 
+## Limitación conocida
+
+La dirección de la API configurada en `src/app/services/compendium-api.service.ts` ya no está disponible, por lo que los listados de armas y monstruos no cargan hasta que se actualice.
+
 ## Tecnologías
 
 Ionic 8, Angular 18, TypeScript, Capacitor 6 y Firebase.
