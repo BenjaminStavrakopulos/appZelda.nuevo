@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class CompendiumApiService {
 
-  private apiUrl = 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/';
+  private apiUrl = 'https://api.hyrule-compendium.com/v3/compendium/category/';
 
   constructor(private http: HttpClient) { }
 

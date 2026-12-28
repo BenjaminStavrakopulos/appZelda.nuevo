@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { CompendiumApiService } from 'src/app/services/compendium-api.service';
 import { LoadingController, ToastController } from '@ionic/angular';
 
 @Component({
@@ -13,7 +13,7 @@ export class BossPage implements OnInit {
   isLoading: boolean = true; 
 
   constructor(
-    private http: HttpClient,
+    private compendiumApi: CompendiumApiService,
     private loadingController: LoadingController,
     private toastController: ToastController
   ) {}
@@ -28,11 +28,8 @@ export class BossPage implements OnInit {
     });
     await this.loading.present();
 
-    const apiUrl = 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/monsters';
-
-    this.http.get<any>(apiUrl).subscribe(
+    this.compendiumApi.getCategoryData('monsters').subscribe(
       async (response) => {
-        console.log('Bosses recibidos:', response);
         this.bosses = response.data; 
         this.isLoading = false; 
         await this.loading.dismiss(); 

@@ -4,18 +4,23 @@ Aplicación móvil hecha con Ionic y Angular para consultar armas y monstruos de
 
 [Página de presentación](https://benjaminstavrakopulos.github.io/zelda.github.io/)
 
+| Armas | Monstruos |
+|---|---|
+| <img src="docs/armas.png" width="260" alt="Listado de armas"> | <img src="docs/monstruos.png" width="260" alt="Listado de monstruos"> |
+
 ## Funcionalidades
 
 - Registro, inicio de sesión y recuperación de contraseña con Firebase Authentication.
-- Listado de armas y monstruos desde la API pública Hyrule Compendium.
+- Listado de armas y monstruos desde la API pública [Hyrule Compendium](https://github.com/gadhagod/Hyrule-Compendium-API).
 - Creación, edición y eliminación de registros con imagen.
 - Foto de perfil tomada con la cámara o elegida de la galería.
 - Rutas protegidas según el estado de la sesión.
 - Página de error 404 con envío de reporte.
 
-## Limitación conocida
+## Limitaciones conocidas
 
-La dirección de la API configurada en `src/app/services/compendium-api.service.ts` ya no está disponible, por lo que los listados de armas y monstruos no cargan hasta que se actualice.
+- Los nombres y descripciones del compendio están en inglés, el idioma de la API.
+- Guardar imágenes requiere un proyecto de Firebase con Storage activo. El bucket configurado en este repositorio no está disponible.
 
 ## Tecnologías
 
